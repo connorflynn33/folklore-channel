@@ -1,1 +1,1 @@
-{"name":"folklore-channel","private":true,"dependencies":{"@fontsource/alegreya":"*","@fontsource/alegreya-sans":"*","@fontsource/grenze-gotisch":"*","@fontsource/shippori-mincho":"*","@napi-rs/canvas":"*","three":"^0.187.0"}}
+{"name":"folklore-channel","private":true,"dependencies":{"@fontsource/alegreya":"*","@fontsource/alegreya-sans":"*","@fontsource/alfa-slab-one":"^5.3.1","@fontsource/grenze-gotisch":"*","@fontsource/shippori-mincho":"*","@napi-rs/canvas":"*","three":"^0.187.0"}}
