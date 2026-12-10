@@ -1,1 +1,1 @@
-{"name":"folklore-channel","private":true,"dependencies":{"@napi-rs/canvas":"*","@fontsource/alegreya":"*","@fontsource/alegreya-sans":"*","@fontsource/grenze-gotisch":"*","@fontsource/shippori-mincho":"*"}}
+{"name":"folklore-channel","private":true,"dependencies":{"@fontsource/alegreya":"*","@fontsource/alegreya-sans":"*","@fontsource/grenze-gotisch":"*","@fontsource/shippori-mincho":"*","@napi-rs/canvas":"*","three":"^0.187.0"}}
