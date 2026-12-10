@@ -9,7 +9,20 @@ A vertical horror Short (1080x1920, 30 fps, 60 to 120 seconds) that retells one 
 - Retell in new words. Never copy a published version. Keep to old or traditional legends, not modern authors' characters.
 - Say in the description what the legend is, where it comes from and what was changed.
 
-## Making it
+## Animation style
+The channel owner wants the animation style to vary between videos. Check the Style column in `STORIES.md` and do not use the same style as the previous episode. Pick what suits the legend.
+- **2D drawn**: `teke-teke`, `noppera-bo`, `nuckelavee` (`node ep.js`, canvas).
+- **Lit 3D cartoon**: `deacon` (three.js in `kit3d.js`, filmed by `film.py`). Big-eyed cartoon people, a realistic monster, warm lantern light against cold moonlight, bold white captions with key words in red. The owner asked for this look, so come back to it often.
+- New styles are welcome, such as paper cutout, shadow puppets, woodcut or ink wash, if test frames look good enough to publish.
+
+### Rendering the 3D style
+Run from the episode folder, with `vo.json` already made by `voice.py`:
+1. `python3 film.py info` writes `cues.json`. `python3 film.py stills out.jpg 4.4 9.7 ...` draws test frames at those seconds.
+2. `python3 film.py render out 0 1 2 ...` draws scenes, about 1.2 seconds a frame. Split the scenes between two processes: a 105 second video takes about 35 minutes. Finished scenes are skipped on a rerun.
+3. A scene must not rely on objects that another scene creates, because scenes render in separate processes.
+4. Join, then encode at `-crf 25 -maxrate 6000k -bufsize 12000k`.
+
+## Making it (2D style; story, sound, joining and checks apply to all)
 Start from the closest folder in `episodes/`, but draw new scenes, figures, colours and sound each time. Episodes must not look like copies of each other.
 1. `sh setup.sh`
 2. `voice.py bm_lewis .92` records the narration and writes timings.
