@@ -1,17 +1,19 @@
 # How an episode is made
 
-A vertical horror Short (1080x1920, 30 fps, 60 to 120 seconds) that retells one real legend in original words.
+A vertical Short (1080x1920, 30 fps, 60 to 120 seconds) that retells one story in original words.
 
 ## Story
-- Pick a legend that is not in `STORIES.md`, from a different culture than the last few. Check its details on the web first.
-- Dread and one strong reveal. No gore, no children harmed, no suicide. Adults only as victims or ghosts.
-- Open with a warning or a hook in the first three seconds. Short spoken sentences. End on a last scare.
-- Retell in new words. Never copy a published version. Keep to old or traditional legends, not modern authors' characters.
-- Say in the description what the legend is, where it comes from and what was changed.
+Since December 2026 the channel tells stories of Catholic saints and medieval legends (it used to be horror folklore, episodes 1 to 5).
+- Pick a story that is not in `STORIES.md`: a traditional legend or miracle of a saint (the Golden Legend, a saint's medieval Life) or a medieval legend or chronicle tale. Vary saints, countries and centuries. Check its details on the web first.
+- Tell it reverently and faithfully. Never mock the faith or the saint. Say plainly when something is legend rather than history.
+- Keep the channel's gripping, atmospheric tone: a hook in the first three seconds, suspense, one strong reveal or miracle, a memorable last line. No gore, no harm to children shown, no suicide.
+- Retell in new words. Never copy a published version or translation.
+- Say in the description who the saint is or what the story is, where and when it comes from, its source and what was changed.
 
 ## Animation style
 The channel owner wants the animation style to vary between videos. Check the Style column in `STORIES.md` and do not use the same style as the previous episode. Pick what suits the legend.
 - **2D drawn**: `teke-teke`, `noppera-bo`, `nuckelavee` (`node ep.js`, canvas).
+- **Illuminated manuscript**: `tarasque` (`node ep.js`, canvas, kit in `illum.js`). The picture is a miniature on a parchment page with gold leaf, diaper backgrounds, ivy borders and the narration written below in blackletter with key words in red.
 - **Lit 3D cartoon**: `deacon` (three.js in `kit3d.js`, filmed by `film.py`). Big-eyed cartoon people, a realistic monster, warm lantern light against cold moonlight, bold white captions with key words in red. The owner asked for this look, so come back to it often.
 - New styles are welcome, such as paper cutout, shadow puppets, woodcut or ink wash, if test frames look good enough to publish.
 
