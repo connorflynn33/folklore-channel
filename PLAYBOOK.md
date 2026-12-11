@@ -3,10 +3,10 @@
 A vertical Short (1080x1920, 30 fps, 60 to 120 seconds) that retells one story in original words.
 
 ## Story
-Since December 2026 the channel tells stories of Catholic saints, priests, popes and the Church (it used to be horror folklore, episodes 1 to 5), in the same creepy horror-lore style as before. The owner did not want the gentle illuminated-manuscript look of episode 6; `cure-of-ars` is the model.
-- Pick a story that is not in `STORIES.md`: an eerie or dramatic episode from a saint's, priest's or pope's life or legend (spiritual battles, exorcisms, apparitions, miracles, relics, martyrdoms told without gore). Vary countries and centuries. Check its details on the web first.
+Since December 2026 the channel tells stories of Catholic saints, priests, popes and the Church (it used to be horror folklore, episodes 1 to 5), They do not have to be scary: the tone can be eerie, dramatic, inspiring or moving, whatever fits the story. The owner did not like the illuminated-manuscript look of episode 6 and liked the lit 3D cartoon of `cure-of-ars`.
+- Pick a story that is not in `STORIES.md`: a striking episode from a saint's, priest's or pope's life or legend (miracles, conversions, acts of courage, apparitions, spiritual battles, martyrdoms told without gore). Vary the tone too. Vary countries and centuries. Check its details on the web first.
 - Tell it faithfully and reverently: never mock the faith or the saint. Say plainly when something is legend or testimony rather than established history.
-- Hook in the first three seconds, dread, one strong reveal, a last chill. Short spoken sentences. No gore, no harm to children shown, no suicide.
+- Hook in the first three seconds, a clear turning point, a memorable last line. Short spoken sentences. No gore, no harm to children shown, no suicide.
 - Retell in new words. Never copy a published version or translation.
 - Say in the description who the person is, where and when it happened, the sources and what was changed.
 
