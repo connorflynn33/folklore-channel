@@ -8,5 +8,6 @@
 | 4 | The Deacon of Dark River | Iceland | Deacon_of_Dark_River.mp4 | Lit 3D cartoon |
 | 5 | El Silbón (The Whistler) | Venezuela (Los Llanos) | El_Silbon.mp4 | Woodcut print |
 | 6 | Saint Martha and the Tarasque | France (Provence), Golden Legend | Saint_Martha_and_the_Tarasque.mp4 | Illuminated manuscript |
+| 7 | The Curé of Ars and the Grappin | France (Ars), Saint John Vianney | Cure_of_Ars.mp4 | Lit 3D cartoon |
 
-Ideas: Saint George and the dragon, Saint Guthlac and the demons of the fens, Saint Brendan's voyage, Saint Columba and the Loch Ness beast, the Wolf of Gubbio and Saint Francis
+Ideas: Padre Pio's night battles, Saint Benedict and the poisoned cup, Pope Leo XIII's vision, Saint Anthony tormented in the desert, Saint Gemma Galgani, Saint Michael at Monte Gargano
