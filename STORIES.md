@@ -9,5 +9,6 @@
 | 5 | El Silbón (The Whistler) | Venezuela (Los Llanos) | El_Silbon.mp4 | Woodcut print |
 | 6 | Saint Martha and the Tarasque | France (Provence), Golden Legend | Saint_Martha_and_the_Tarasque.mp4 | Illuminated manuscript |
 | 7 | The Curé of Ars and the Grappin | France (Ars), Saint John Vianney | Cure_of_Ars.mp4 | Lit 3D cartoon |
+| 8 | Saint Benedict and the Poisoned Cup | Italy (Subiaco), Gregory the Great's Dialogues II.3 | Saint_Benedict_Poisoned_Cup.mp4 | Lit 3D cartoon |
 
-Ideas: Padre Pio's night battles, Saint Benedict and the poisoned cup, Pope Leo XIII's vision, Saint Anthony tormented in the desert, Saint Gemma Galgani, Saint Michael at Monte Gargano
+Ideas: Padre Pio's night battles, Pope Leo XIII's vision, Saint Anthony tormented in the desert, Saint Gemma Galgani, Saint Michael at Monte Gargano
