@@ -14,5 +14,6 @@
 | 10 | Saint Columba and the Beast of the Ness | Scotland (River Ness), Adomnán's Life of Columba II.27 | Saint_Columba_Beast_of_the_Ness.mp4 | Lit 3D cartoon |
 | 11 | Pope Saint Leo the Great and Attila the Hun | Italy (River Mincio near Mantua, 452), Prosper of Aquitaine's Chronicle and the later legend of Peter and Paul | Pope_Leo_and_Attila.mp4 | Lit 3D cartoon |
 | 12 | Saint Nicholas of Myra and the Sword | Turkey (Myra, Lycia) and Constantinople, 4th century; the Praxis de stratelatis (c. AD 400) | Saint_Nicholas_of_Myra.mp4 | Lit 3D cartoon |
+| 13 | Saint Patrick and the Easter Fire | Ireland (Hill of Slane and Tara, 5th century), Muirchú's Life of Patrick (late 7th century) | Saint_Patrick_Easter_Fire.mp4 | Lit 3D cartoon |
 
 Ideas: Padre Pio's night battles, Pope Leo XIII's vision, Saint Anthony tormented in the desert, Saint Gemma Galgani, Saint Michael at Monte Gargano
