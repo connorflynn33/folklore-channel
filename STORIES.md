@@ -16,5 +16,6 @@
 | 12 | Saint Nicholas of Myra and the Sword | Turkey (Myra, Lycia) and Constantinople, 4th century; the Praxis de stratelatis (c. AD 400) | Saint_Nicholas_of_Myra.mp4 | Lit 3D cartoon |
 | 13 | Saint Patrick and the Easter Fire | Ireland (Hill of Slane and Tara, 5th century), Muirchú's Life of Patrick (late 7th century) | Saint_Patrick_Easter_Fire.mp4 | Lit 3D cartoon |
 | 14 | Saint Boniface and the Thunder Oak | Germany (Geismar, Hesse, around 723), Willibald's Life of Boniface (8th century) | Saint_Boniface_Thunder_Oak.mp4 | Lit 3D cartoon |
+| 15 | Saint Francis Xavier and the Crab | Indonesia (Baranura, Moluccas, 1546), sworn testimony of Fausto Rodrigues | Saint_Francis_Xavier_Crab.mp4 | Lit 3D cartoon |
 
 Ideas: Padre Pio's night battles, Pope Leo XIII's vision, Saint Anthony tormented in the desert, Saint Gemma Galgani, Saint Michael at Monte Gargano
