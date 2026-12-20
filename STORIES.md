@@ -18,5 +18,6 @@
 | 14 | Saint Boniface and the Thunder Oak | Germany (Geismar, Hesse, around 723), Willibald's Life of Boniface (8th century) | Saint_Boniface_Thunder_Oak.mp4 | Lit 3D cartoon |
 | 15 | Saint Francis Xavier and the Crab | Indonesia (Baranura, Moluccas, 1546), sworn testimony of Fausto Rodrigues | Saint_Francis_Xavier_Crab.mp4 | Lit 3D cartoon |
 | 16 | Saint Isidore the Farmer and the White Oxen | Spain (Madrid, 12th century), the Life of Saint Isidore by John the Deacon (Juan Diácono) | Saint_Isidore_White_Oxen.mp4 | Lit 3D cartoon |
+| 17 | Saint Francis and the First Christmas Crib at Greccio | Italy (Greccio, Rieti valley, Christmas 1223), Thomas of Celano's First Life and Saint Bonaventure's Major Legend | Saint_Francis_Greccio_First_Crib.mp4 | Lit 3D cartoon |
 
 Ideas: Padre Pio's night battles, Pope Leo XIII's vision, Saint Anthony tormented in the desert, Saint Gemma Galgani, Saint Michael at Monte Gargano
