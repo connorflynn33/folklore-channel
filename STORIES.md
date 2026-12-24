@@ -22,5 +22,6 @@
 | 18 | Saint John of Kanty and the Robbers | Poland (Kraków) and the road to Rome, 15th century; Clement XIII's bull of canonization (1767) and the Roman Breviary | Saint_John_of_Kanty_Robbers.mp4 | Lit 3D cartoon |
 | 19 | Saint Michael on Monte Gargano (the bull, the arrow and the cave) | Italy (Monte Sant'Angelo, Gargano, Apulia, around 490), Liber de apparitione Sancti Michaelis (8th to 9th century) | Saint_Michael_Monte_Gargano.mp4 | Lit 3D cartoon |
 | 20 | Saint Jerome and the Lion of Bethlehem | Bethlehem (Palestine), late 4th century; the Golden Legend (13th century), a story first told of Saint Gerasimus of the Jordan | Saint_Jerome_Lion_of_Bethlehem.mp4 | Lit 3D cartoon |
+| 21 | Saint Brendan and the Island That Swam (Jasconius) | Ireland (Kerry) and the Atlantic, 6th century; the Navigatio Sancti Brendani (written c. 800 to 900), chapter 10 | Saint_Brendan_Island_That_Swam.mp4 | Lit 3D cartoon |
 
 Ideas: Padre Pio's night battles, Pope Leo XIII's vision, Saint Anthony tormented in the desert, Saint Gemma Galgani
