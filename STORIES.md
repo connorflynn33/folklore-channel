@@ -24,5 +24,6 @@
 | 20 | Saint Jerome and the Lion of Bethlehem | Bethlehem (Palestine), late 4th century; the Golden Legend (13th century), a story first told of Saint Gerasimus of the Jordan | Saint_Jerome_Lion_of_Bethlehem.mp4 | Lit 3D cartoon |
 | 21 | Saint Brendan and the Island That Swam (Jasconius) | Ireland (Kerry) and the Atlantic, 6th century; the Navigatio Sancti Brendani (written c. 800 to 900), chapter 10 | Saint_Brendan_Island_That_Swam.mp4 | Lit 3D cartoon |
 | 22 | Saint Martin de Porres and the Mice | Peru (Lima, convent of the Holy Rosary, early 17th century); Giuliana Cavallini's biography, from the beatification testimonies | Saint_Martin_de_Porres_Mice.mp4 | Lit 3D cartoon |
+| 23 | Saint Martin of Tours and the Half Cloak | Roman Gaul (Amiens, 4th century); Sulpicius Severus's Life of Saint Martin, chapter 3 (c. 396) | Saint_Martin_of_Tours_Half_Cloak.mp4 | Lit 3D cartoon |
 
 Ideas: Padre Pio's night battles, Pope Leo XIII's vision, Saint Anthony tormented in the desert, Saint Gemma Galgani
