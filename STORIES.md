@@ -26,5 +26,6 @@
 | 22 | Saint Martin de Porres and the Mice | Peru (Lima, convent of the Holy Rosary, early 17th century); Giuliana Cavallini's biography, from the beatification testimonies | Saint_Martin_de_Porres_Mice.mp4 | Lit 3D cartoon |
 | 23 | Saint Martin of Tours and the Half Cloak | Roman Gaul (Amiens, 4th century); Sulpicius Severus's Life of Saint Martin, chapter 3 (c. 396) | Saint_Martin_of_Tours_Half_Cloak.mp4 | Lit 3D cartoon |
 | 24 | Saint Thomas Becket and the Open Door | England (Canterbury Cathedral, 29 December 1170); Edward Grim's eyewitness Life of Saint Thomas | Saint_Thomas_Becket_Open_Door.mp4 | Lit 3D cartoon |
+| 25 | Saint Anthony of Padua and the Sermon to the Fish | Italy (Rimini, at the mouth of the Marecchia, c. 1223); the Little Flowers of Saint Francis, chapter 40 (14th century) | Saint_Anthony_Sermon_to_the_Fish.mp4 | Lit 3D cartoon |
 
 Ideas: Padre Pio's night battles, Pope Leo XIII's vision, Saint Anthony tormented in the desert, Saint Gemma Galgani
