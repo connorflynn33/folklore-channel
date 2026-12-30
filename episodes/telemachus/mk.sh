@@ -1,0 +1,1 @@
+cd /home/claude/folklore-channel/episodes/telemachus && (echo "// Saint Telemachus, the monk in the arena (Theodoret, Ecclesiastical History V.26): lit 3D cartoon"; echo; cat base.js sets.js tl.js) > ep.js

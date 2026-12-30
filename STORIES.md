@@ -28,5 +28,6 @@
 | 24 | Saint Thomas Becket and the Open Door | England (Canterbury Cathedral, 29 December 1170); Edward Grim's eyewitness Life of Saint Thomas | Saint_Thomas_Becket_Open_Door.mp4 | Lit 3D cartoon |
 | 25 | Saint Anthony of Padua and the Sermon to the Fish | Italy (Rimini, at the mouth of the Marecchia, c. 1223); the Little Flowers of Saint Francis, chapter 40 (14th century) | Saint_Anthony_Sermon_to_the_Fish.mp4 | Lit 3D cartoon |
 | 26 | Pope Saint Sylvester and the Dragon Under Rome | Italy (Rome, 4th century, in Constantine's reign); the Life of Saint Silvester in Jacobus de Voragine's Golden Legend (13th century) | Pope_Sylvester_Dragon_Under_Rome.mp4 | Lit 3D cartoon |
+| 27 | Saint Telemachus, the Monk in the Arena | Italy (Rome, traditionally 1 January 404, under the emperor Honorius); Theodoret's Ecclesiastical History V.26 (5th century) | Saint_Telemachus_Monk_in_the_Arena.mp4 | Lit 3D cartoon |
 
 Ideas: Padre Pio's night battles, Pope Leo XIII's vision, Saint Anthony tormented in the desert, Saint Gemma Galgani
