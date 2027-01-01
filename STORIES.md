@@ -30,5 +30,6 @@
 | 26 | Pope Saint Sylvester and the Dragon Under Rome | Italy (Rome, 4th century, in Constantine's reign); the Life of Saint Silvester in Jacobus de Voragine's Golden Legend (13th century) | Pope_Sylvester_Dragon_Under_Rome.mp4 | Lit 3D cartoon |
 | 27 | Saint Telemachus, the Monk in the Arena | Italy (Rome, traditionally 1 January 404, under the emperor Honorius); Theodoret's Ecclesiastical History V.26 (5th century) | Saint_Telemachus_Monk_in_the_Arena.mp4 | Lit 3D cartoon |
 | 28 | Saint Basil the Great and the Prefect Modestus ("Perhaps you have never met a bishop") | Turkey (Caesarea in Cappadocia, around 371, under the emperor Valens); Gregory of Nazianzus, Oration 43 (funeral oration on Basil) | Saint_Basil_Never_Met_a_Bishop.mp4 | Lit 3D cartoon |
+| 29 | Saint Genevieve and the Huns ("Stay, and pray") | France (Paris, 451, as Attila's army crossed Gaul); the anonymous Life of Saint Genevieve (its author says eighteen years after her death) | Saint_Genevieve_and_the_Huns.mp4 | Lit 3D cartoon |
 
 Ideas: Padre Pio's night battles, Pope Leo XIII's vision, Saint Anthony tormented in the desert, Saint Gemma Galgani
